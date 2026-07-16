@@ -37,23 +37,23 @@ The dataset contains customer demographic information, subscribed services, bill
 
 ## 👩🏻‍💻Tech Stack
 
-### Programming & Analysis✍🏻
+### Programming & Analysis
 
 - Python
 - Jupyter Notebook
 
-### Python Libraries✍🏻
+### Python Libraries
 
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 
-### Data Visualization✍🏻
+### Data Visualization
 
 - Power BI
 
-### Version Control✍🏻
+### Version Control
 
 - Git
 - GitHub
@@ -180,7 +180,8 @@ Telecom-Customer-Churn-Analysis
 
 ## 📊Dashboard Preview
 
-> Add a screenshot of your Power BI Dashboard here.
+<img width="1137" height="635" alt="Dashboard" src="https://github.com/user-attachments/assets/3c718b17-fabc-4d05-bd57-3195522f3ae6" />
+
 
 ```md
 ![Dashboard Preview](Images/dashboard.png)
