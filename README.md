@@ -227,4 +227,4 @@ Telecom-Customer-Churn-Analysis
 **Manya Mishra**
 
 MCA (Artificial Intelligence & Machine Learning)  
-Aspiring Data Analyst/Scientist | Python | SQL | Power BI | Data Analytics
+Aspiring Data Analyst/ Data Scientist | Python | SQL | Power BI | Data Analytics
